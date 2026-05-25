@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100" width="200" height="100">
+  <!-- KTV logo - simplified design -->
+  <!-- Background circle -->
+  <circle cx="100" cy="50" r="40" fill="#FF1744" stroke="#FF1744" stroke-width="2"/>
+  
+  <!-- "KTV" text -->
+  <text x="100" y="58" 
+        font-family="Arial Black, sans-serif" 
+        font-size="24" 
+        font-weight="bold" 
+        fill="white" 
+        text-anchor="middle">KTV</text>
+</svg>

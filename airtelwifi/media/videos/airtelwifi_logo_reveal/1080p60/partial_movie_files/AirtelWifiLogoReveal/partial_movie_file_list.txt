@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:D:/Kodo/Animation/airtelwifi/media/videos/airtelwifi_logo_reveal/1080p60/partial_movie_files/AirtelWifiLogoReveal/3977891868_4057704608_223132457.mp4'
+file 'file:D:/Kodo/Animation/airtelwifi/media/videos/airtelwifi_logo_reveal/1080p60/partial_movie_files/AirtelWifiLogoReveal/2852726489_4030918596_1449435371.mp4'
+file 'file:D:/Kodo/Animation/airtelwifi/media/videos/airtelwifi_logo_reveal/1080p60/partial_movie_files/AirtelWifiLogoReveal/2852726489_1754310298_3291751565.mp4'
+file 'file:D:/Kodo/Animation/airtelwifi/media/videos/airtelwifi_logo_reveal/1080p60/partial_movie_files/AirtelWifiLogoReveal/2852726489_3609994520_3130675157.mp4'
+file 'file:D:/Kodo/Animation/airtelwifi/media/videos/airtelwifi_logo_reveal/1080p60/partial_movie_files/AirtelWifiLogoReveal/2852726489_2630005886_1908366635.mp4'
+file 'file:D:/Kodo/Animation/airtelwifi/media/videos/airtelwifi_logo_reveal/1080p60/partial_movie_files/AirtelWifiLogoReveal/2852726489_3201849554_1042723172.mp4'

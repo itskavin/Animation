@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 80" width="250" height="80">
+  <!-- News Channel logo - generic news design -->
+  <!-- Background rectangle -->
+  <rect x="10" y="10" width="230" height="60" fill="#E91E63" stroke="#E91E63" stroke-width="2" rx="5"/>
+  
+  <!-- "NEWS" text -->
+  <text x="70" y="35" 
+        font-family="Arial, sans-serif" 
+        font-size="18" 
+        font-weight="bold" 
+        fill="white">NEWS</text>
+  
+  <!-- "CHANNEL" text -->
+  <text x="70" y="55" 
+        font-family="Arial, sans-serif" 
+        font-size="14" 
+        font-weight="normal" 
+        fill="white">CHANNEL</text>
+  
+  <!-- Globe icon -->
+  <circle cx="35" cy="40" r="15" fill="none" stroke="white" stroke-width="2"/>
+  <path d="M 20 40 Q 35 25 50 40 Q 35 55 20 40" fill="none" stroke="white" stroke-width="1.5"/>
+  <path d="M 35 25 L 35 55" stroke="white" stroke-width="1.5"/>
+</svg>
